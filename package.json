@@ -1,0 +1,8 @@
+{
+  "name": "momasi",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "latest"
+  }
+}
